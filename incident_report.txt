@@ -1,0 +1,8 @@
+SOC Incident Response Report
+========================================
+Generated on: 2025-09-09 12:00:00
+
+[Medium] Failed Login -> 2025-09-08 10:05:23 LOGIN FAILED user=admin ip=192.168.1.20
+[Medium] Failed Login -> 2025-09-08 10:08:42 LOGIN FAILED user=test ip=45.33.12.90
+[High] Malware Detected -> 2025-09-08 10:10:02 MALWARE ALERT file=invoice.pdf ip=103.25.12.45
+[Medium] Failed Login -> 2025-09-08 10:15:47 LOGIN FAILED user=root ip=45.33.12.90
